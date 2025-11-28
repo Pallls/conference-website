@@ -6,7 +6,7 @@ import jakarta.persistence.Table;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 
-@Table(name = "`users`")
+@Table(name = "users")
 @Entity
 public class User {
 
@@ -28,7 +28,7 @@ public class User {
         return name;
     }
 
-    public String getEmailId(){
+    public String getEmail(){
         return email;
     }
 
